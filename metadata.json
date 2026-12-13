@@ -1,0 +1,6 @@
+{
+  "name": "Shop with Rajathraj Naik",
+  "description": "Complete online shopping application for Shop with Rajathraj Naik in India with UPI checkout, order tracking, customer accounts, and a private owner admin dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
